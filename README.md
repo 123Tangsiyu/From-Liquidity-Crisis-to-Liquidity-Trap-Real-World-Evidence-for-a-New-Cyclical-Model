@@ -1,0 +1,2 @@
+# From-Liquidity-Crisis-to-Liquidity-Trap-Real-World-Evidence-for-a-New-Cyclical-Model
+The optimal red blood cell transfusion strategy in the context of fluid resuscitation remains controversial. This study aims to investigate the differential dynamics of the hemoglobin turnover rate (HTR) and inflation index between survivors and non-survivors with septic shock complicated by fluid overload, based on a novel circulatory model.
